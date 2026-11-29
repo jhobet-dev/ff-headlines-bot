@@ -1,6 +1,5 @@
 {
   "newsIds": [
-    "9866593",
     "9866594",
     "9866596",
     "9866599",
@@ -499,7 +498,8 @@
     "9871531",
     "9871532",
     "9871539",
-    "9871540"
+    "9871540",
+    "9871544"
   ],
   "calendarKeys": [
     "Federal Funds Rate-07-29-2026-6:00pm",
@@ -569,6 +569,9 @@
     "Retail Sales m/m-11-17-2026-1:30pm",
     "FOMC Meeting Minutes-11-18-2026-7:00pm",
     "Core PCE Price Index m/m-11-25-2026-1:30pm",
-    "Prelim GDP q/q-11-25-2026-1:30pm"
+    "Prelim GDP q/q-11-25-2026-1:30pm",
+    "Average Hourly Earnings m/m-12-04-2026-1:30pm",
+    "Non-Farm Employment Change-12-04-2026-1:30pm",
+    "Unemployment Rate-12-04-2026-1:30pm"
   ]
 }
