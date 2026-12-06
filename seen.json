@@ -1,7 +1,5 @@
 {
   "newsIds": [
-    "9875244",
-    "9875245",
     "9875246",
     "9875247",
     "9875253",
@@ -499,7 +497,9 @@
     "9881605",
     "9881606",
     "9881623",
-    "9881638"
+    "9881638",
+    "9881856",
+    "9881863"
   ],
   "calendarKeys": [
     "Federal Funds Rate-07-29-2026-6:00pm",
@@ -572,6 +572,14 @@
     "Prelim GDP q/q-11-25-2026-1:30pm",
     "Average Hourly Earnings m/m-12-04-2026-1:30pm",
     "Non-Farm Employment Change-12-04-2026-1:30pm",
-    "Unemployment Rate-12-04-2026-1:30pm"
+    "Unemployment Rate-12-04-2026-1:30pm",
+    "Federal Funds Rate-12-09-2026-7:00pm",
+    "FOMC Economic Projections-12-09-2026-7:00pm",
+    "FOMC Statement-12-09-2026-7:00pm",
+    "FOMC Press Conference-12-09-2026-7:30pm",
+    "Core CPI m/m-12-10-2026-1:30pm",
+    "Core CPI y/y-12-10-2026-1:30pm",
+    "CPI m/m-12-10-2026-1:30pm",
+    "CPI y/y-12-10-2026-1:30pm"
   ]
 }
